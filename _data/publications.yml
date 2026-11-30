@@ -1,4 +1,23 @@
 main:
+  - title: "When Rerankers Work Together: Better and Faster Reranking without Joint Training"
+    authors:
+      - name: "Yanqiao Chen"
+        equal: true
+      - name: "Dongsheng Hou"
+        equal: true
+      - name: "Yuhan Rui"
+        highlight: true
+        equal: true
+    equal_note: "* Equal contribution"
+    conference: "arXiv preprint, 2026"
+    conference_short: "arXiv"
+    pdf: "https://arxiv.org/pdf/2611.33844"
+    url: "https://arxiv.org/abs/2611.33844"
+    image: "./assets/img/publications/rerankers-together-teaser.png"
+    others: '<a href="https://creativecommons.org/licenses/by/4.0/" class="btn btn-sm z-depth-0" style="font-size:12px;">Figure: CC BY 4.0</a>'
+    tags:
+      - NLP
+
   - title: "PermVLA: Factorization Order as a Regularizer for VLA Learning"
     authors:
       - name: "Yanqiao Chen"
